@@ -5,5 +5,5 @@ urlpatterns = [
     path("admin/", admin.site.urls),
     path("api/auth/", include("accounts.urls")),
     path("api/trips/", include("trips.urls")),
-    path("api/bookings/", include("bookings.urls")),
+    path("api/bookings/", include("booking.urls")),
 ]

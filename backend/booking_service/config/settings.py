@@ -17,9 +17,9 @@ INSTALLED_APPS = [
     "django.contrib.staticfiles",
     "rest_framework",
     "corsheaders",
-    "accounts",
-    "trips",
-    "bookings",
+    'accounts',
+    'trips',
+    'booking',
 ]
 
 MIDDLEWARE = [
@@ -52,9 +52,13 @@ TEMPLATES = [
 ]
 
 DATABASES = {
-    "default": {
-        "ENGINE": "django.db.backends.sqlite3",
-        "NAME": BASE_DIR / "db.sqlite3",
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'booking_db',
+        'USER': 'postgres',
+        'PASSWORD': 'moumen35',
+        'HOST': 'localhost',
+        'PORT': '5432',
     }
 }
 
