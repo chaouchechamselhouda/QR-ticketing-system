@@ -12,9 +12,3 @@ db.sqlite3
 
 # Environment variables
 .env
-
-# Ignore Django apps
-backend/booking_service/accounts/
-backend/booking_service/bookings/
-backend/booking_service/trips/
-backend/validation_service/validation/
