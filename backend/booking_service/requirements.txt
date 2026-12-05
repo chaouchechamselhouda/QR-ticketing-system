@@ -4,3 +4,4 @@ django-cors-headers
 qrcode[pil]
 djangorestframework-simplejwt
 gunicorn
+python-dotenv
