@@ -1,3 +1,4 @@
+
 pipeline {
     agent any
 
@@ -34,12 +35,12 @@ pipeline {
                     docker run --rm \
                         -v "$WORKSPACE/backend/booking_service:/app" \
                         -w /app python:3.12-slim \
-                        sh -c "pip install --no-cache-dir -r requirements.txt psycopg2-binary && python manage.py test accounts"
+                        sh -c "pip install --no-cache-dir --retries 10 --timeout 120 -r requirements.txt psycopg2-binary && python manage.py test accounts"
 
                     docker run --rm \
                         -v "$WORKSPACE/backend/validation_service:/app" \
                         -w /app python:3.12-slim \
-                        sh -c "pip install --no-cache-dir -r requirements.txt psycopg2-binary && python manage.py test validation"
+                        sh -c "pip install --no-cache-dir --retries 10 --timeout 120 -r requirements.txt psycopg2-binary && python manage.py test validation"
                 '''
             }
         }
